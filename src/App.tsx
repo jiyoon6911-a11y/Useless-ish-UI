@@ -37,6 +37,9 @@ export default function App() {
             <p className="mt-1.5 text-xs text-[#4A544B]">
               원하는 화면과 움직임을 정확한 디자인 용어로 골라 직접 보고 조작해 보세요.
             </p>
+            <p className="mt-2 text-xs font-semibold text-[#171D18]">
+              26-2 생성형 AI와 지역문화데이터 sw 멘토링 자료 <span aria-hidden="true" className="mx-1.5 text-[#4A544B]">·</span> 한림대 디지털인문예술전공 홍지윤
+            </p>
           </div>
           <div className="flex flex-wrap items-center gap-5 text-xs font-medium text-[#4A544B]">
             <a href="#layout-nav" className="hover:text-[#171D18] hover:underline">
