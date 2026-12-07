@@ -1,0 +1,6 @@
+{
+  "name": "알뜰신UI",
+  "description": "원하는 화면과 움직임을 정확한 디자인 용어로 골라 설명하는 인터랙티브 UI·모션 용어 사전",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
